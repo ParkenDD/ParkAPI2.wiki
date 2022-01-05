@@ -136,6 +136,7 @@ number of lots: 20 (pa1), 14 (pa2)
 | `attribution.url` | `http://www.freiburg.de/pb/,Lde/231355.html`                                                                                                            | `None`                                                                                                                                                   |
 | `coords.lat`      | `47.9946843`                                                                                                                                            | `47.9960901`                                                                                                                                             |
 | `coords.lng`      | `7.8474426`                                                                                                                                             | `7.8494005`                                                                                                                                              |
+| `name`            | `Freiburg`                                                                                                                                              | `Freiburg im Breisgau`                                                                                                                                   |
 | `source`          | `http://stadtplan.freiburg.de/wfs/gdm_pls/gdm_plslive?request=getfeature&service=wfs&version=1.1.0&typename=pls&outputformat=geojson&srsname=epsg:4326` | `https://geoportal.freiburg.de/wfs/gdm_pls/gdm_plslive?request=getfeature&service=wfs&version=1.1.0&typename=pls&outputformat=geojson&srsname=epsg:4326` |
 | `url`             | `http://www.freiburg.de/pb/,Lde/231355.html`                                                                                                            | `https://www.freiburg.de/pb/,Lde/231355.html`                                                                                                            |
 
@@ -312,7 +313,6 @@ number of lots: 51 (pa1), 49 (pa2)
 | `attribution.url`         | *not present* | `https://www.govdata.de/dl-de/zero-2-0`        |
 | `coords.lat`              | `50.941387`   | `50.938361`                                    |
 | `coords.lng`              | `6.958249`    | `6.959974`                                     |
-| `name`                    | `Köln`        | `Koeln`                                        |
 
 
 
@@ -359,6 +359,7 @@ number of lots: 16 (pa1), 8 (pa2)
 | `attribution.url`         | *not present*                                        | `None`                                                |
 | `coords.lat`              | `50.388856`                                          | `50.401267250000004`                                  |
 | `coords.lng`              | `8.063907`                                           | `8.06785013031749`                                    |
+| `name`                    | `Limburg`                                            | `Limburg an der Lahn`                                 |
 | `source`                  | `http://p127393.mittwaldserver.info/LM/_pls/pls.php` | `https://p127393.mittwaldserver.info/LM/_pls/pls.php` |
 | `url`                     | `https://www.limburg.de/`                            | `https://www.limburg.de/Verkehr/Parken`               |
 
@@ -377,7 +378,6 @@ number of lots: 30 (pa1), 23 (pa2)
 | `attribution.url`         | *not present*                                                  | `None`                           |
 | `coords.lat`              | `53.86893`                                                     | `53.866444`                      |
 | `coords.lng`              | `10.68729`                                                     | `10.684738`                      |
-| `name`                    | `Lübeck`                                                       | `Luebeck`                        |
 | `source`                  | `http://kwlpls.adiwidjaja.info`                                | `None`                           |
 | `url`                     | `http://www.kwl-luebeck.de/parken/aktuelle-parkplatzbelegung/` | `https://www.parken-luebeck.de/` |
 
@@ -447,7 +447,6 @@ number of lots: 15 (pa1), 15 (pa2)
 | `attribution.url`         | *not present*                                            | `https://www.stadt-muenster.de/tiefbauamt/impressum.html` |
 | `coords.lat`              | `51.96236`                                               | `51.9625101`                                              |
 | `coords.lng`              | `7.62571`                                                | `7.6251879`                                               |
-| `name`                    | `Münster`                                                | `Muenster`                                                |
 | `source`                  | `http://www.stadt-muenster.de/tiefbauamt/parkleitsystem` | `None`                                                    |
 | `url`                     | `http://www.stadt-muenster.de/tiefbauamt/parkleitsystem` | `https://www.stadt-muenster.de/tiefbauamt/parkleitsystem` |
 
@@ -466,7 +465,6 @@ number of lots: 19 (pa1), 19 (pa2)
 | `attribution.url`     | `http://www.nuernberg.de/`                                                               | `https://www.nuernberg.de/`                                                           |
 | `coords.lat`          | `49.455277`                                                                              | `49.453872`                                                                           |
 | `coords.lng`          | `11.077134`                                                                              | `11.077298`                                                                           |
-| `name`                | `Nürnberg`                                                                               | `Nuernberg`                                                                           |
 | `source`              | `http://www.tiefbauamt.nuernberg.de/site/parken/parkhausbelegung/parkhaus_belegung.html` | `None`                                                                                |
 | `url`                 | `https://www.nuernberg.de/internet/stadtportal/index.html`                               | `https://tiefbauamt.nuernberg.de/site/parken/parkhausbelegung/parkhaus_belegung.html` |
 
@@ -565,7 +563,6 @@ number of lots: 36 (pa1), 31 (pa2)
 | `attribution.url` | `http://www.plszh.ch/impressum.jsp`                                          | `https://www.plszh.ch/impressum.jsp`                   |
 | `coords.lat`      | `47.36667`                                                                   | `47.3744489`                                           |
 | `coords.lng`      | `8.55`                                                                       | `8.5410422`                                            |
-| `name`            | `Zürich`                                                                     | `Zuerich`                                              |
 | `source`          | `http://www.pls-zh.ch/plsFeed/rss`                                           | `https://www.pls-zh.ch/plsFeed/rss`                    |
 | `url`             | `https://www.stadt-zuerich.ch/portal/de/index/ogd/daten/parkleitsystem.html` | `https://data.stadt-zuerich.ch/dataset/parkleitsystem` |
 
